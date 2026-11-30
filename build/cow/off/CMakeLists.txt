@@ -14,25 +14,25 @@
 
 find_package(linux-headers-generic REQUIRED)
 
-add_library(build-cow-on)
+add_library(build-cow-off)
 
 
-target_compile_options(build-cow-on PRIVATE
+target_compile_options(build-cow-off PRIVATE
   -DNO_CUSTOM_CHAR_PTR_STD_COMPARATOR
 )
 
-target_link_libraries(build-cow-on PUBLIC
+target_link_libraries(build-cow-off PUBLIC
   linux-headers-generic::linux-headers-generic
 )
 
-target_sources(build-cow-on PRIVATE
-  ${PROJECT_SOURCE_DIR}/build/cow/on/lib.c
+target_sources(build-cow-off PRIVATE
+  ${PROJECT_SOURCE_DIR}/build/cow/off/lib.c
 )
 
 
 set_property(
   SOURCE
-  ${PROJECT_SOURCE_DIR}/build/cow/on/lib.c
+  ${PROJECT_SOURCE_DIR}/build/cow/off/lib.c
   APPEND
   PROPERTY
   COMPILE_OPTIONS

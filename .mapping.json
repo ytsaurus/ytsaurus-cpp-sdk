@@ -18,7 +18,7 @@
   "SECURITY.md":"yt/opensource/repos/ytsaurus-cpp-sdk/github_toplevel/SECURITY.md",
   "build/CMakeLists.txt":"",
   "build/cow/CMakeLists.txt":"",
-  "build/cow/on/CMakeLists.txt":"",
+  "build/cow/off/CMakeLists.txt":"",
   "build/induced/CMakeLists.txt":"",
   "build/induced/by_bison/CMakeLists.txt":"",
   "build/mapping.conf.json":"devtools/ya/opensource/mapping.conf.json",
