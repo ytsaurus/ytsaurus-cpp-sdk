@@ -39,6 +39,7 @@ target_link_libraries(library-cpp-computation PUBLIC
   cpp-containers-absl
   cpp-containers-insert_only_concurrent_cache
   library-cpp-iterator
+  library-cpp-int128
   cpp-yt-misc
   library-cpp-serializer
   library-query-base
@@ -116,6 +117,7 @@ target_link_libraries(library-cpp-computation.global PUBLIC
   cpp-containers-absl
   cpp-containers-insert_only_concurrent_cache
   library-cpp-iterator
+  library-cpp-int128
   cpp-yt-misc
   library-cpp-serializer
   library-query-base
