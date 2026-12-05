@@ -988,6 +988,7 @@
   "yt/yt/flow/library/cpp/source_read_delay/unittests/CMakeLists.txt":"",
   "yt/yt/flow/library/cpp/tables/CMakeLists.txt":"",
   "yt/yt/flow/library/cpp/tables/tests/CMakeLists.txt":"",
+  "yt/yt/flow/library/cpp/tables/tests/lib/CMakeLists.txt":"",
   "yt/yt/flow/library/cpp/tables/tests/test_failed_message_actions/CMakeLists.linux-aarch64.txt":"",
   "yt/yt/flow/library/cpp/tables/tests/test_failed_message_actions/CMakeLists.linux-x86_64.txt":"",
   "yt/yt/flow/library/cpp/tables/tests/test_failed_message_actions/CMakeLists.txt":"",
