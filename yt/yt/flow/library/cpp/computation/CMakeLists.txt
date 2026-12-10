@@ -47,6 +47,7 @@ target_link_libraries(library-cpp-computation PUBLIC
   library-cpp-common
   library-cpp-distributed_throttler
   library-cpp-resources
+  library-cpp-status_profiler
   library-cpp-tables
   cpp-connectors-common
   library-cpp-misc
@@ -125,6 +126,7 @@ target_link_libraries(library-cpp-computation.global PUBLIC
   library-cpp-common
   library-cpp-distributed_throttler
   library-cpp-resources
+  library-cpp-status_profiler
   library-cpp-tables
   cpp-connectors-common
   library-cpp-misc

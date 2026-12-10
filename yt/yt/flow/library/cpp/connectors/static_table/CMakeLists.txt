@@ -38,6 +38,7 @@ target_link_libraries(cpp-connectors-static_table PUBLIC
   library-cpp-common
   cpp-connectors-common
   library-cpp-resources
+  library-cpp-status_profiler
   yt-yt-core
   yt-yt-client
   yt-library-re2
@@ -75,6 +76,7 @@ target_link_libraries(cpp-connectors-static_table.global PUBLIC
   library-cpp-common
   cpp-connectors-common
   library-cpp-resources
+  library-cpp-status_profiler
   yt-yt-core
   yt-yt-client
   yt-library-re2

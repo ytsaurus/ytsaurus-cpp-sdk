@@ -38,6 +38,7 @@ target_link_libraries(cpp-connectors-servicelog PUBLIC
   cpp-connectors-common
   library-cpp-misc
   library-cpp-resources
+  library-cpp-status_profiler
   yt-yt-core
   yt-yt-client
 )
@@ -74,6 +75,7 @@ target_link_libraries(cpp-connectors-servicelog.global PUBLIC
   cpp-connectors-common
   library-cpp-misc
   library-cpp-resources
+  library-cpp-status_profiler
   yt-yt-core
   yt-yt-client
 )

@@ -37,7 +37,7 @@ target_link_libraries(cpp-companion-manager PUBLIC
   cpp-companion-client
   yt-library-process
   library-cpp-common
-  library-cpp-misc
+  library-cpp-status_profiler
   library-cpp-resources
 )
 
@@ -74,7 +74,7 @@ target_link_libraries(cpp-companion-manager.global PUBLIC
   cpp-companion-client
   yt-library-process
   library-cpp-common
-  library-cpp-misc
+  library-cpp-status_profiler
   library-cpp-resources
 )
 

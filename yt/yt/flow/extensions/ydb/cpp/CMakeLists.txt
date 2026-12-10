@@ -40,6 +40,7 @@ target_link_libraries(extensions-ydb-cpp PUBLIC
   extensions-ydb-sdk
   library-cpp-computation
   cpp-connectors-common
+  library-cpp-status_profiler
   yt-library-arcadia_future_interop
 )
 
@@ -90,6 +91,7 @@ target_link_libraries(extensions-ydb-cpp.global PUBLIC
   extensions-ydb-sdk
   library-cpp-computation
   cpp-connectors-common
+  library-cpp-status_profiler
   yt-library-arcadia_future_interop
 )
 

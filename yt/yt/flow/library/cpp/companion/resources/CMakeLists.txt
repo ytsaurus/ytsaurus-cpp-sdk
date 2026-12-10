@@ -37,7 +37,7 @@ target_link_libraries(cpp-companion-resources PUBLIC
   cpp-companion-client
   cpp-companion-manager
   library-cpp-common
-  library-cpp-misc
+  library-cpp-status_profiler
   library-cpp-resources
 )
 
@@ -68,7 +68,7 @@ target_link_libraries(cpp-companion-resources.global PUBLIC
   cpp-companion-client
   cpp-companion-manager
   library-cpp-common
-  library-cpp-misc
+  library-cpp-status_profiler
   library-cpp-resources
 )
 

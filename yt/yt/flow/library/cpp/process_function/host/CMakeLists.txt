@@ -34,6 +34,7 @@ target_link_libraries(cpp-process_function-host PUBLIC
   yutil
   library-cpp-process_function
   library-cpp-computation
+  library-cpp-status_profiler
 )
 
 target_sources(cpp-process_function-host PRIVATE
@@ -66,6 +67,7 @@ target_link_libraries(cpp-process_function-host.global PUBLIC
   yutil
   library-cpp-process_function
   library-cpp-computation
+  library-cpp-status_profiler
 )
 
 target_sources(cpp-process_function-host.global PRIVATE
