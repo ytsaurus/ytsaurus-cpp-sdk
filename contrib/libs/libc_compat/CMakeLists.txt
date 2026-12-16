@@ -23,6 +23,7 @@ target_compile_options(contrib-libs-libc_compat PRIVATE
 
 target_include_directories(contrib-libs-libc_compat PUBLIC
   ${PROJECT_SOURCE_DIR}/contrib/libs/libc_compat/include/readpassphrase
+  ${PROJECT_SOURCE_DIR}/contrib/libs/libc_compat/close_range
 )
 
 target_link_libraries(contrib-libs-libc_compat PUBLIC
@@ -34,6 +35,7 @@ target_sources(contrib-libs-libc_compat PRIVATE
   ${PROJECT_SOURCE_DIR}/contrib/libs/libc_compat/readpassphrase.c
   ${PROJECT_SOURCE_DIR}/contrib/libs/libc_compat/strlcat.c
   ${PROJECT_SOURCE_DIR}/contrib/libs/libc_compat/strlcpy.c
+  ${PROJECT_SOURCE_DIR}/contrib/libs/libc_compat/close_range/close_range.c
 )
 
 
@@ -64,6 +66,14 @@ set_property(
 set_property(
   SOURCE
   ${PROJECT_SOURCE_DIR}/contrib/libs/libc_compat/strlcpy.c
+  APPEND
+  PROPERTY
+  COMPILE_OPTIONS
+)
+
+set_property(
+  SOURCE
+  ${PROJECT_SOURCE_DIR}/contrib/libs/libc_compat/close_range/close_range.c
   APPEND
   PROPERTY
   COMPILE_OPTIONS
