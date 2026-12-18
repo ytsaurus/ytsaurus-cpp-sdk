@@ -868,6 +868,8 @@
   "yt/yt/flow/library/cpp/companion/unittests/CMakeLists.linux-x86_64.txt":"",
   "yt/yt/flow/library/cpp/companion/unittests/CMakeLists.txt":"",
   "yt/yt/flow/library/cpp/computation/CMakeLists.txt":"",
+  "yt/yt/flow/library/cpp/computation/stores/CMakeLists.txt":"",
+  "yt/yt/flow/library/cpp/computation/stores/proto/CMakeLists.txt":"",
   "yt/yt/flow/library/cpp/computation/unittests/CMakeLists.linux-aarch64.txt":"",
   "yt/yt/flow/library/cpp/computation/unittests/CMakeLists.linux-x86_64.txt":"",
   "yt/yt/flow/library/cpp/computation/unittests/CMakeLists.txt":"",
