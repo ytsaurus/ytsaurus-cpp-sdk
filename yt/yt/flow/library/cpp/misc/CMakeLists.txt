@@ -15,8 +15,8 @@
 find_package(linux-headers-generic REQUIRED)
 
 add_subdirectory(proto)
-add_subdirectory(unittests)
 add_subdirectory(testing)
+add_subdirectory(unittests)
 add_subdirectory(benchmarks)
 
 add_library(library-cpp-misc)
