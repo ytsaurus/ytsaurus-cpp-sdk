@@ -32,6 +32,7 @@ target_link_libraries(common-controller-proto PUBLIC
   contrib-libs-cxxsupp
   yutil
   yt_proto-yt-core
+  cpp-common-proto
   cpp-misc-proto
   protobuf::libprotobuf
   protobuf::libprotoc
