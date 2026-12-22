@@ -1045,6 +1045,7 @@
   "yt/yt/flow/tests/extension_registry/CMakeLists.txt":"",
   "yt/yt/library/CMakeLists.txt":"",
   "yt/yt/library/arcadia_future_interop/CMakeLists.txt":"",
+  "yt/yt/library/arrow_metadata/CMakeLists.txt":"",
   "yt/yt/library/auth/CMakeLists.txt":"",
   "yt/yt/library/backtrace_introspector/CMakeLists.txt":"",
   "yt/yt/library/backtrace_introspector/http/CMakeLists.txt":"",
