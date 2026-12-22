@@ -657,6 +657,7 @@
   "yt/cpp/mapreduce/interface/logging/ut/CMakeLists.linux-aarch64.txt":"",
   "yt/cpp/mapreduce/interface/logging/ut/CMakeLists.linux-x86_64.txt":"",
   "yt/cpp/mapreduce/interface/logging/ut/CMakeLists.txt":"",
+  "yt/cpp/mapreduce/interface/raw_io_interface/CMakeLists.txt":"",
   "yt/cpp/mapreduce/interface/ut/CMakeLists.linux-aarch64.txt":"",
   "yt/cpp/mapreduce/interface/ut/CMakeLists.linux-x86_64.txt":"",
   "yt/cpp/mapreduce/interface/ut/CMakeLists.txt":"",
