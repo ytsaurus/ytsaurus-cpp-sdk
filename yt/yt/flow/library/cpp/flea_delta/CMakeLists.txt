@@ -14,6 +14,8 @@
 
 find_package(linux-headers-generic REQUIRED)
 
+find_package(Protobuf REQUIRED)
+
 add_subdirectory(unittests)
 
 add_library(library-cpp-flea_delta)
@@ -34,13 +36,21 @@ target_link_libraries(library-cpp-flea_delta PUBLIC
   linux-headers-generic::linux-headers-generic
   contrib-libs-cxxsupp
   yutil
-  cpp-yt-coding
+  protobuf::libprotobuf
+  protobuf::libprotoc
+  contrib-libs-xxhash
+  cpp-containers-stack_vector
   cpp-yt-error
-  cpp-yt-farmhash
-  cpp-yt-misc
 )
 
 target_sources(library-cpp-flea_delta PRIVATE
+  ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/flea_delta/bytes.cpp
+  ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/flea_delta/checksum_avx2.cpp
   ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/flea_delta/codec.cpp
+  ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/flea_delta/columns.cpp
+  ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/flea_delta/fields.cpp
+  ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/flea_delta/match.cpp
+  ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/flea_delta/output.cpp
+  ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/flea_delta/quick.cpp
 )
 

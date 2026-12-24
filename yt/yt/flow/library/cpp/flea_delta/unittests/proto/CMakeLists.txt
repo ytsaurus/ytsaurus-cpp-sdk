@@ -14,24 +14,43 @@
 
 find_package(linux-headers-generic REQUIRED)
 
-add_library(cpp-yt-farmhash INTERFACE)
+find_package(Protobuf REQUIRED)
+
+add_library(flea_delta-unittests-proto)
 
 
-target_compile_options(cpp-yt-farmhash INTERFACE
-  -Wdeprecated-this-capture
-  -Wimplicit-fallthrough
-  -Wparentheses
-  -Wno-logical-op-parentheses
-  -Wno-bitwise-op-parentheses
-  -Wswitch
-  -Wreturn-type
+target_compile_options(flea_delta-unittests-proto PRIVATE
   -DNO_CUSTOM_CHAR_PTR_STD_COMPARATOR
 )
 
-target_link_libraries(cpp-yt-farmhash INTERFACE
+target_link_libraries(flea_delta-unittests-proto PUBLIC
   linux-headers-generic::linux-headers-generic
   contrib-libs-cxxsupp
   yutil
-  contrib-libs-farmhash
+  protobuf::libprotobuf
+  protobuf::libprotoc
 )
 
+target_proto_messages(flea_delta-unittests-proto PRIVATE
+  ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/flea_delta/unittests/proto/current.proto
+  ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/flea_delta/unittests/proto/legacy.proto
+)
+
+target_sources(flea_delta-unittests-proto PRIVATE
+  ${PROJECT_BINARY_DIR}/yt/yt/flow/library/cpp/flea_delta/unittests/proto/current.pb.h
+  ${PROJECT_BINARY_DIR}/yt/yt/flow/library/cpp/flea_delta/unittests/proto/legacy.pb.h
+)
+
+
+target_proto_outs(flea_delta-unittests-proto
+  --cpp_out=${PROJECT_BINARY_DIR}/
+)
+
+target_proto_addincls(flea_delta-unittests-proto
+  ./
+  ${PROJECT_SOURCE_DIR}/
+  ${PROJECT_BINARY_DIR}
+  ${PROJECT_SOURCE_DIR}
+  ${PROJECT_BINARY_DIR}
+  ${protobuf_INCLUDE_DIRS}
+)
