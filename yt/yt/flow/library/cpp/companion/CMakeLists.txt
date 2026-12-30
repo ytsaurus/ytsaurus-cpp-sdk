@@ -19,8 +19,8 @@ add_subdirectory(proto)
 add_subdirectory(manager)
 add_subdirectory(resources)
 add_subdirectory(unittests)
-add_subdirectory(benchmark)
 add_subdirectory(server)
+add_subdirectory(benchmark)
 
 add_library(library-cpp-companion)
 
@@ -42,14 +42,18 @@ target_link_libraries(library-cpp-companion PUBLIC
   yutil
   cpp-companion-client
   cpp-companion-manager
+  cpp-companion-proto
   cpp-companion-resources
   library-cpp-common
   library-cpp-computation
+  cpp-connectors-common
   library-cpp-misc
+  library-cpp-status_profiler
 )
 
 target_sources(library-cpp-companion PRIVATE
   ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/companion/companion_computation_base.cpp
+  ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/companion/companion_ordered_source.cpp
   ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/companion/swift_map_companion_computation.cpp
   ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/companion/swift_ordered_source_companion_computation.cpp
   ${PROJECT_SOURCE_DIR}/yt/yt/flow/library/cpp/companion/transform_companion_computation.cpp
@@ -78,10 +82,13 @@ target_link_libraries(library-cpp-companion.global PUBLIC
   yutil
   cpp-companion-client
   cpp-companion-manager
+  cpp-companion-proto
   cpp-companion-resources
   library-cpp-common
   library-cpp-computation
+  cpp-connectors-common
   library-cpp-misc
+  library-cpp-status_profiler
 )
 
 target_sources(library-cpp-companion.global PRIVATE
